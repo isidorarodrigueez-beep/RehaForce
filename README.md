@@ -14,6 +14,12 @@ Prototipo educativo (no clínico) · Electrónica para Ingeniería Biomédica ·
 | Pantalla OLED, LED, buzzer con melodía, botón ON/OFF | Pruebas de repetibilidad |
 | Registro de datos por USB (CSV) | |
 
+## Demo
+<img src="docs/demo/prototipo_caja.jpg" alt="Prototipo RehaForce en la caja impresa" width="320">
+
+- [Video: prototipo armado en la caja impresa](docs/demo/demo_prototipo_caja.mp4)
+- [Video: placa funcionando (OLED, LED y buzzer)](docs/demo/demo_placa.mp4)
+
 ## Arquitectura
 ![Diagrama de bloques](docs/diagrama_bloques.png)
 
