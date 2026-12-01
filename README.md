@@ -5,14 +5,14 @@ Prototipo educativo (no clínico) · Electrónica para Ingeniería Biomédica ·
 **Grupo 10:** Isidora Rodriguez · Verena Stolzenbach
 
 ## Estado y versión
-**Versión presentada en la defensa final: `v1.2`** (etiqueta de git `v1.2`).
+**Versión presentada en la defensa final: `v1.3`** (etiqueta de git `v1.3`).
 
 | Funciona | Pendiente |
 |---|---|
 | PCB fabricada en la universidad (cobre, una cara + puentes) | Calibración con referencia (balanza) — la tabla del firmware tiene valores de ejemplo |
 | Lectura de 2 FSR, tara, máximo, meta | Montaje final en la caja impresa |
 | Pantalla OLED, LED, buzzer con melodía, botón ON/OFF | Pruebas de repetibilidad |
-| Registro de datos por USB (CSV) | Versión en Newtons (`v1.3`) en prueba |
+| Registro de datos por USB (CSV) | |
 
 ## Arquitectura
 ![Diagrama de bloques](docs/diagrama_bloques.png)
@@ -28,7 +28,7 @@ Prototipo educativo (no clínico) · Electrónica para Ingeniería Biomédica ·
 
 Archivos principales:
 - Electrónica: [`electronica/kicad/`](electronica/kicad/) (esquemático y PCB), [`electronica/outputs/gerbers/`](electronica/outputs/gerbers/) (Gerber y taladros)
-- Firmware: [`firmware/rehaforce_v1_2/`](firmware/rehaforce_v1_2/) (versión presentada), [`firmware/rehaforce_v1_3/`](firmware/rehaforce_v1_3/) (en Newtons), [`firmware/rehaforce_prueba/`](firmware/rehaforce_prueba/) (prueba por bloques)
+- Firmware: [`firmware/rehaforce_v1_3/`](firmware/rehaforce_v1_3/) (versión presentada, en Newtons), [`firmware/rehaforce_v1_2/`](firmware/rehaforce_v1_2/) (versión anterior, en kg), [`firmware/rehaforce_prueba/`](firmware/rehaforce_prueba/) (prueba por bloques)
 - Mecánica: [`mecanica/`](mecanica/) (caja, tapa, barra, pernos en STL/STEP)
 - Documentación: [`docs/`](docs/) (bitácora, informes, datasheets)
 
@@ -39,12 +39,12 @@ Archivos principales:
 - **Configuración** (al inicio del `.ino`): `META` / `META_N` (meta de fuerza) y la tabla `CAL_CRUDO` / `CAL_GRAMOS` (calibración).
 
 Pasos para compilar y cargar:
-1. Abrir `firmware/rehaforce_v1_2/rehaforce_v1_2.ino`.
+1. Abrir `firmware/rehaforce_v1_3/rehaforce_v1_3.ino`.
 2. Elegir placa **Arduino Nano** y el puerto USB.
 3. Verificar (✓) y Subir (→).
 
 ## Software
-No se requiere aplicación externa: toda la lógica corre en el microcontrolador. Opcionalmente, el **Serial Plotter** del Arduino IDE (115200 baudios) muestra la curva, y los datos CSV (`tiempo_ms,crudo,gramos,maximo,meta`) se pueden copiar a Excel.
+No se requiere aplicación externa: toda la lógica corre en el microcontrolador. Opcionalmente, el **Serial Plotter** del Arduino IDE (115200 baudios) muestra la curva, y los datos CSV (`tiempo_ms,crudo,fuerza_N,maximo_N,meta_N`) se pueden copiar a Excel.
 
 ## Comprobación inicial
 1. Conectar el USB: la pantalla muestra **"RehaForce – Apagado"**.

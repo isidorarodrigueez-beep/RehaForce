@@ -10,5 +10,5 @@
 | 20/11/2026 | Firmware de prueba por bloques: todo funciona. Firmware v1.1 (botón ON/OFF) y v1.2 (melodía en la meta). |
 | 25/11/2026 | Diseño mecánico: caja, tapa, barra con 2 resortes y pernos guía (STL/STEP). |
 | 26/11/2026 | Placa fabricada en cobre en la universidad, montada y funcionando. v1.3 en Newtons. |
-| [fecha] | Calibración con balanza y pruebas de validación. |
-| [fecha] | Defensa final con `v1.2`. |
+| 30/11/2026 | Prototipo armado con caja impresa. Demo grabada: R1 cumple (máx 20,4 N, se activa la melodía al superar la meta de 20 N). Firmware v1.3 (Newtons) cargado en la placa. |
+| 01/12/2026 | Defensa final con `v1.3`. |
